@@ -14,25 +14,25 @@ nocite: |
 
 ```
 
-I'm a Health Data Scientist in the Research Department at the Boise VA Medical Center. My Ph.D. training was in cognitive science and neuroscience and includes expertise in building statistical and machine learning models, and creating and managing databases. I've applied these skills over the course of my career in various capacities: (1) as a research scientist at several academic institutions studying language learning, (2) doing organizational science in industry, and (3) at the U.S. Department of Veterans Affairs working on biomedical studies.
+I'm a Health Data Scientist in the Research Department at the Boise VA Medical Center. My Ph.D. training was in cognitive science and neuroscience and includes expertise in building statistical and machine learning models, and creating and managing databases. I've applied these skills over the course of my career in various capacities: (1) as a research scientist at several academic institutions studying language learning, (2) doing organizational science in industry, and (3) at the U.S. Department of Veterans Affairs working on biomedical studies.[@taylor2026]
 
 <br> ![Jeremy Boyd, Ph.D.](home_image.png){fig-align="left"} <br>
 
 ## Education
 
--   Ph.D., Interdisciplinary Program in Cognitive Science. (2007). [University of California, San Diego](https://ucsd.edu/). La Jolla, CA.
--   M.A., Teaching English as a Second Language. (1999). [University of Idaho](https://www.uidaho.edu/). Moscow, ID.
--   B.A. English Literature. (1997). [University of Idaho](https://www.uidaho.edu/). Moscow, ID.
+- Ph.D., Interdisciplinary Program in Cognitive Science. (2007). [University of California, San Diego](https://ucsd.edu/). La Jolla, CA.
+- M.A., Teaching English as a Second Language. (1999). [University of Idaho](https://www.uidaho.edu/). Moscow, ID.
+- B.A. English Literature. (1997). [University of Idaho](https://www.uidaho.edu/). Moscow, ID.
 
 ## Employment
 
--   Health Data Scientist. (2022-present). [U.S. Department of Veterans Affairs](https://www.va.gov/) and [Idaho Veterans Research & Education Foundation](https://ivref.org/). Boise, ID.
--   Data Science Consultant. (2012-present). Boise, ID.
--   People Data Scientist. (2015-2020). [Micron Technology, Inc.](https://www.micron.com/). Boise, ID.
--   Lecturer. (2013-2015). Human Development Program. [University of California, San Diego](https://ucsd.edu/). La Jolla, CA.
--   Research Scientist. (2011-2012). Center for Research in Language. [University of California, San Diego](https://ucsd.edu/). La Jolla, CA.
--   Postdoctoral Research Scientist. (2009-2011). Department of Psychology. [University of Illinois at Urbana-Champaign](https://illinois.edu/). Urbana, IL.
--   Postdoctoral Research Scientist. (2007-2009). Department of Psychology. [Princeton University](https://www.princeton.edu/). Princeton, NJ.
+- Health Data Scientist. (2022-present). [U.S. Department of Veterans Affairs](https://www.va.gov/) and [Idaho Veterans Research & Education Foundation](https://ivref.org/). Boise, ID.
+- Data Science Consultant. (2012-present). Boise, ID.
+- People Data Scientist. (2015-2020). [Micron Technology, Inc.](https://www.micron.com/). Boise, ID.
+- Lecturer. (2013-2015). Human Development Program. [University of California, San Diego](https://ucsd.edu/). La Jolla, CA.
+- Research Scientist. (2011-2012). Center for Research in Language. [University of California, San Diego](https://ucsd.edu/). La Jolla, CA.
+- Postdoctoral Research Scientist. (2009-2011). Department of Psychology. [University of Illinois at Urbana-Champaign](https://illinois.edu/). Urbana, IL.
+- Postdoctoral Research Scientist. (2007-2009). Department of Psychology. [Princeton University](https://www.princeton.edu/). Princeton, NJ.
 
 ## Publications
 
