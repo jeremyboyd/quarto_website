@@ -1,5 +1,53 @@
 [
   {
+    "id": "taylor2026",
+    "DOI": "10.3389/fpubh.2026.1625363",
+    "ISSN": "2296-2565",
+    "URL": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1625363/full",
+    "accessed": {
+      "date-parts": []
+    },
+    "author": [
+      {
+        "family": "Taylor",
+        "given": "Ian"
+      },
+      {
+        "family": "Boyd",
+        "given": "Jeremy K."
+      },
+      {
+        "family": "McIndoo",
+        "given": "Eric"
+      },
+      {
+        "family": "Ammons",
+        "given": "Mary Cloud B."
+      }
+    ],
+    "citationkey": "taylor2026",
+    "container-title": "Frontiers in Public Health",
+    "container-title-short": "Front. Public Health",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          28
+        ]
+      ]
+    },
+    "key": "KJK2WMRD",
+    "language": "English",
+    "libraryid": "1",
+    "providerkey": "2509FBBE-5BB0-44C4-B119-6083A81ED673",
+    "publisher": "Frontiers",
+    "source": "Frontiers",
+    "title": "A retrospective cohort study of viral and sociodemographic determinants of long COVID among Idaho veterans",
+    "type": "article-journal",
+    "volume": "14"
+  },
+  {
     "id": "madaras-kelly2026",
     "DOI": "10.57264/cer-2025-0163",
     "URL": "https://becarispublishing.com/doi/abs/10.57264/cer-2025-0163",
@@ -151,7 +199,10 @@
     "providerkey": "2509FBBE-5BB0-44C4-B119-6083A81ED673",
     "source": "Silverchair",
     "title": "A longitudinal assessment of greenhouse gas emissions from inhaler devices in a national health system",
-    "type": "article-journal"
+    "type": "article-journal",
+    "volume": "334",
+    "issue": "18",
+    "page": "1667-1669"
   },
   {
     "DOI": "10.1097/MD.0000000000043172",
@@ -686,53 +737,5 @@
     "title": "On the representational status of /s/-clusters",
     "type": "article-journal",
     "volume": "2"
-  },
-  {
-    "id": "taylor2026",
-    "DOI": "10.3389/fpubh.2026.1625363",
-    "ISSN": "2296-2565",
-    "URL": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1625363/full",
-    "accessed": {
-      "date-parts": []
-    },
-    "author": [
-      {
-        "family": "Taylor",
-        "given": "Ian"
-      },
-      {
-        "family": "Boyd",
-        "given": "Jeremy K."
-      },
-      {
-        "family": "McIndoo",
-        "given": "Eric"
-      },
-      {
-        "family": "Ammons",
-        "given": "Mary Cloud B."
-      }
-    ],
-    "citationkey": "taylor2026",
-    "container-title": "Frontiers in Public Health",
-    "container-title-short": "Front. Public Health",
-    "issued": {
-      "date-parts": [
-        [
-          2026,
-          4,
-          28
-        ]
-      ]
-    },
-    "key": "KJK2WMRD",
-    "language": "English",
-    "libraryid": "1",
-    "providerkey": "2509FBBE-5BB0-44C4-B119-6083A81ED673",
-    "publisher": "Frontiers",
-    "source": "Frontiers",
-    "title": "A retrospective cohort study of viral and sociodemographic determinants of long COVID among Idaho veterans",
-    "type": "article-journal",
-    "volume": "14"
   }
 ]
